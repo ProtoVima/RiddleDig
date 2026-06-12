@@ -622,8 +622,8 @@ export default function RiddleAndDig() {
     const totalStars = scores.reduce((a, s) => a + s.stars, 0);
     const isBest = progress && totPts >= progress.bestGold;
     const shareText = mode === "daily"
-      ? `👑 Riddle & Dig Daily #${dailyNum()} — ${totPts} gold, ${totalStars}/30 ⭐${progress?.streak > 1 ? ` (🔥 ${progress.streak}-day streak)` : ""}`
-      : `👑 Riddle & Dig: ${totPts} gold, ${totalStars}/30 ⭐! Can you beat my quest?`;
+      ? `👑 Riddle & Dig Daily #${dailyNum()} — ${totPts} gold, ${totalStars}/30 ⭐${progress?.streak > 1 ? ` (🔥 ${progress.streak}-day streak)` : ""}\nhttps://riddle-dig.vercel.app/`
+      : `👑 Riddle & Dig: ${totPts} gold, ${totalStars}/30 ⭐! Can you beat my quest?\nhttps://riddle-dig.vercel.app/`;
     return (
       <div style={pageBg("radial-gradient(120% 90% at 50% 0%, #3a2a08 0%, #221604 60%, #0e0902 100%)")}>
         {fonts}
